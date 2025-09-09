@@ -1,0 +1,5 @@
+filename,description,size,colors
+wall_north.xpm,Red brick with mortar,4467,4
+wall_south.xpm,Gray stone blocks,4467,4
+wall_east.xpm,Wooden planks,4466,4
+wall_west.xpm,Metal panels,4466,4
